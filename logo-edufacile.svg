@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">EDUFACILE-REUSSITE</title><desc id="desc">Livre ouvert devant la carte du Gabon, encadré d'épis de blé dorés.</desc>
+<defs><clipPath id="gabon"><path d="M91 18 112 13 132 20 146 16 160 31 174 34 183 51 176 66 185 82 176 98 184 116 170 130 160 139 96 139 83 125 69 116 75 99 65 83 75 66 70 49 82 39Z"/></clipPath></defs>
+<g fill="none" stroke="#d9a62d" stroke-width="4" stroke-linecap="round">
+<path d="M46 218C14 174 19 95 66 48M210 218c32-44 27-123-20-170"/>
+<path d="M46 218 35 199m9-8-18-12m22-4-19-17m26-1-19-18m27-1-16-18m23 1-12-18m16 0-7-18"/>
+<path d="m210 218 11-19m-9-8 18-12m-22-4 19-17m-26-1 19-18m-27-1 16-18m-23 1 12-18m-16 0 7-18"/>
+</g>
+<g fill="#e7b83e">
+<ellipse cx="31" cy="183" rx="7" ry="14" transform="rotate(-48 31 183)"/><ellipse cx="27" cy="160" rx="7" ry="14" transform="rotate(-43 27 160)"/><ellipse cx="38" cy="137" rx="7" ry="14" transform="rotate(-35 38 137)"/><ellipse cx="48" cy="113" rx="7" ry="14" transform="rotate(-28 48 113)"/><ellipse cx="59" cy="91" rx="7" ry="14" transform="rotate(-22 59 91)"/><ellipse cx="70" cy="69" rx="7" ry="14" transform="rotate(-18 70 69)"/>
+<ellipse cx="225" cy="183" rx="7" ry="14" transform="rotate(48 225 183)"/><ellipse cx="229" cy="160" rx="7" ry="14" transform="rotate(43 229 160)"/><ellipse cx="218" cy="137" rx="7" ry="14" transform="rotate(35 218 137)"/><ellipse cx="208" cy="113" rx="7" ry="14" transform="rotate(28 208 113)"/><ellipse cx="197" cy="91" rx="7" ry="14" transform="rotate(22 197 91)"/><ellipse cx="186" cy="69" rx="7" ry="14" transform="rotate(18 186 69)"/>
+</g>
+<path d="M91 18 112 13 132 20 146 16 160 31 174 34 183 51 176 66 185 82 176 98 184 116 170 130 160 139 96 139 83 125 69 116 75 99 65 83 75 66 70 49 82 39Z" fill="#0c6846" stroke="#d9a62d" stroke-width="4"/>
+<g clip-path="url(#gabon)"><path d="M60 18h135v42H60z" fill="#009e60"/><path d="M60 60h135v42H60z" fill="#fcd116"/><path d="M60 102h135v48H60z" fill="#0066b3"/></g>
+<path d="M128 120c-20-21-52-24-83-13l8 78c28-9 54-5 75 12 21-17 47-21 75-12l8-78c-31-11-63-8-83 13Z" fill="#fffdf5" stroke="#123c75" stroke-width="7" stroke-linejoin="round"/>
+<path d="M128 120v77M58 126c23-7 45-5 62 5m-59 8c21-6 40-4 56 5m-54 8c19-5 36-3 50 5m85-31c-23-7-45-5-62 5m59 8c-21-6-40-4-56 5m54 8c-19-5-36-3-50 5" fill="none" stroke="#123c75" stroke-width="3" stroke-linecap="round"/>
+<path d="M39 188c31-11 62-8 89 9 27-17 58-20 89-9l-9 12c-29-9-55-4-80 13-25-17-51-22-80-13Z" fill="#e6b84a" stroke="#123c75" stroke-width="3"/>
+<path d="M128 228l5 10 11 2-8 8 2 8-10-5-10 5 2-8-8-8 11-2Z" fill="#e6b84a"/>
+</svg>
